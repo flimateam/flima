@@ -54,7 +54,9 @@
 <p align="center">
   <img src="assets/shot-01-catalog.png" width="180" alt="Каталог" />
   <img src="assets/shot-02-card.png" width="180" alt="Карточка" />
-  <img src="assets/shot-03-player.png" width="180" alt="Плеер" />
-  <img src="assets/shot-04-account.png" width="180" alt="Профиль" />
   <img src="assets/shot-05-settings.png" width="180" alt="Настройки" />
+  <img src="assets/shot-04-account.png" width="180" alt="Профиль" />
+</p>
+<p align="center">
+  <img src="assets/shot-03-player.png" width="420" alt="Плеер" />
 </p>
